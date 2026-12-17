@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h1 class="logo">amazon<span>.in</span></h1>
+
+        <input type="text" id="searchInput"
+            placeholder="Search Amazon">
+
+        <button onclick="searchProducts()">Search</button>
+
+        <div class="cart">
+            🛒 Cart: <span id="cartCount">0</span>
+        </div>
+    </header>
+
+    <nav class="menu">
+        <span>All</span>
+        <span>Mobiles</span>
+        <span>Electronics</span>
+        <span>Fashion</span>
+        <span>Home</span>
+    </nav>
+
+    <section class="banner">
+        <h2>Welcome to Amazon Clone</h2>
+        <p>Shop your favourite products</p>
+    </section>
+
+    <main>
+        <h2>Today's Deals</h2>
+
+        <div class="products" id="productList">
+
+            <div class="product">
+                <img src="https://placehold.co/200x180?text=Headphones" alt="Headphones">
+                <h3>Wireless Headphones</h3>
+                <p>₹999</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://placehold.co/200x180?text=Watch" alt="Smart Watch">
+                <h3>Smart Watch</h3>
+                <p>₹1,499</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://placehold.co/200x180?text=Shoes" alt="Shoes">
+                <h3>Sports Shoes</h3>
+                <p>₹1,299</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://placehold.co/200x180?text=Phone" alt="Smartphone">
+                <h3>Smartphone</h3>
+                <p>₹12,999</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>Amazon Clone | Created by Me</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
